@@ -7,7 +7,7 @@
 ## About Me
 
 🎓 **M.Sc. in Data Science (Computational Linguistics)** @ University of Macau  
-📍 Based in Mainland China, Hefei  
+📍 Based in China  
 🤖 Passionate about **AI**, **NLP**, and **Computer Vision**  
 💻 Building things with **Python** and **C++**  
 
