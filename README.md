@@ -41,15 +41,15 @@
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🎭 FaceAttendance System</h3>
+      <h3 align="center">🔍 Machine-Generated Text Detection</h3>
       <p align="center">
-        <a href="https://github.com/Empty-Imagination/FaceAttendance_System">
-          <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <a href="https://github.com/Empty-Imagination/cisc7021-final-project">
+          <img src="https://img.shields.io/badge/NLP-Text%20Detection-8A2BE2?style=flat-square" />
+          <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
         </a>
       </p>
-      <p align="center">基于 OpenCV 的人脸识别考勤系统。实现人脸检测、识别和考勤管理的完整解决方案。</p>
-      <p align="center">⭐⭐ 1 &nbsp;|&nbsp; 🍴 0</p>
+      <p align="center">CISC7021 期末项目：RAID 上的 11×11 攻击迁移矩阵，用 artifact probe 揭示检测器学到的是攻击指纹而非作者身份。</p>
+      <p align="center"><a href="https://github.com/Empty-Imagination/cisc7021-final-project">View repository</a></p>
     </td>
     <td width="50%">
       <h3 align="center">🏅 Olympic Medal Prediction</h3>
@@ -91,7 +91,7 @@
   </tr>
 </table>
 
-**More projects:** [java-atm-system](https://github.com/Empty-Imagination/java-atm-system) · [product-inventory-ms](https://github.com/Empty-Imagination/product-inventory-ms) · [growbitlab-notes](https://github.com/Empty-Imagination/growbitlab-notes)
+**More projects:** [FaceAttendance_System](https://github.com/Empty-Imagination/FaceAttendance_System) · [java-atm-system](https://github.com/Empty-Imagination/java-atm-system) · [product-inventory-ms](https://github.com/Empty-Imagination/product-inventory-ms) · [growbitlab-notes](https://github.com/Empty-Imagination/growbitlab-notes)
 
 <br>
 
