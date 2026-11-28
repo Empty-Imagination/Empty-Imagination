@@ -52,15 +52,15 @@
       <p align="center">⭐⭐ 1 &nbsp;|&nbsp; 🍴 0</p>
     </td>
     <td width="50%">
-      <h3 align="center">📖 Re1ief — NLP Guide</h3>
+      <h3 align="center">🏅 Olympic Medal Prediction</h3>
       <p align="center">
-        <a href="https://github.com/Empty-Imagination/Re1ief">
-          <img src="https://img.shields.io/badge/NLP-Text%20Processing-blue?style=flat-square" />
+        <a href="https://github.com/Empty-Imagination/olympic-medal-prediction">
+          <img src="https://img.shields.io/badge/MCM-2025%20Problem%20C-gold?style=flat-square" />
           <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         </a>
       </p>
-      <p align="center">Natural Language Processing 教学与指导网站。提供 NLP 学习资源与教程。</p>
-      <p align="center">⭐⭐ 0 &nbsp;|&nbsp; 🍴 0</p>
+      <p align="center">2025 MCM C 题：用 ARIMA、LSTM-Attention、随机森林与 XGBoost 预测 2028 洛杉矶奥运奖牌榜。</p>
+      <p align="center"><a href="https://github.com/Empty-Imagination/olympic-medal-prediction">View repository</a></p>
     </td>
   </tr>
   <tr>
@@ -90,6 +90,8 @@
     </td>
   </tr>
 </table>
+
+**More projects:** [java-atm-system](https://github.com/Empty-Imagination/java-atm-system) · [product-inventory-ms](https://github.com/Empty-Imagination/product-inventory-ms) · [growbitlab-notes](https://github.com/Empty-Imagination/growbitlab-notes) · [Re1ief](https://github.com/Empty-Imagination/Re1ief)
 
 <br>
 
