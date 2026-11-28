@@ -12,6 +12,7 @@
 💻 Building things with **Python** and **C++**  
 
 - 🌱 I'm currently learning deep learning, NLP, LLMs, and systems programming
+- 📊 Data science portfolio: [live site](https://empty-imagination.github.io/data-science-portfolio/)
 - 📝 I write on my blog: **微信公众号：GrowbitLab**
 
 <br>
@@ -60,6 +61,32 @@
       </p>
       <p align="center">Natural Language Processing 教学与指导网站。提供 NLP 学习资源与教程。</p>
       <p align="center">⭐⭐ 0 &nbsp;|&nbsp; 🍴 0</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">📊 Data Science Portfolio</h3>
+      <p align="center">
+        <a href="https://empty-imagination.github.io/data-science-portfolio/">
+          <img src="https://img.shields.io/badge/Live-Portfolio-3B82F6?style=flat-square" />
+        </a>
+        <a href="https://github.com/Empty-Imagination/data-science-project">
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">King County 房价回归分析与可复现的数据科学作品集，使用 GitHub Pages 发布。</p>
+      <p align="center"><a href="https://github.com/Empty-Imagination/data-science-project">data-science-project</a> &nbsp;|&nbsp; <a href="https://empty-imagination.github.io/data-science-portfolio/">Live site</a></p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🎮 AI Galgame</h3>
+      <p align="center">
+        <a href="https://github.com/Empty-Imagination/ai-galgame">
+          <img src="https://img.shields.io/badge/WeChat-MiniProgram-07C160?style=flat-square&logo=wechat&logoColor=white" />
+          <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">DeepSeek 驱动的微信小程序视觉小说：FastAPI 后端 + 原生小程序 + 本地预览页。</p>
+      <p align="center"><a href="https://github.com/Empty-Imagination/ai-galgame">View repository</a></p>
     </td>
   </tr>
 </table>
